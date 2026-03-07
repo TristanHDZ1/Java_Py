@@ -1,4 +1,4 @@
-# 🚀 Master en Fundamentos de Programación
+# Fundamentos de Programación :))
 
 ![Nivel](https://img.shields.io/badge/Nivel-Evolutivo-blueviolet)
 ![Repo](https://img.shields.io/badge/Contenido-FullStack--Logic-orange)
