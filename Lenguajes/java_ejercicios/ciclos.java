@@ -55,6 +55,16 @@ public class ciclos {
          * ! NOT
          */
 
+        System.out.println("\n=================== OPERADORES LOGICOS ===========================\n");
+        int edad = 25;
+        boolean tiene_id = true;
+
+        if (edad >= 18 && tiene_id) {
+            System.out.println("Puedes entrar a la fiesta");
+        } else {
+            System.out.println("No puedes entrar a la fiesta");
+        }
+
     }
 
 }

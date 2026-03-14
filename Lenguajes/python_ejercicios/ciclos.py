@@ -34,3 +34,30 @@ match dia:
         print("Domingo de descanso")
     case _: #Este seria el defauld (case_)
         print("Dia entre semana o el dia no existe chavo")
+
+
+print("================== Operadores logicos ==========================")
+
+edad=17;
+tiene_id = True;
+
+if edad >= 18 and tiene_id:
+    print("Puedes entrar a la fiesta")
+else:
+    print("No puedes entrar a la fiesta")
+
+
+
+print("======== Verificador de Acceso ========")
+
+edad = int(input("Ingresa tu edad: "))
+tiene_id = input("¿Tienes identificación? (si/no): ")
+
+if edad >= 18 and tiene_id == "si":
+    print("Acceso permitido")
+elif edad >= 18 and tiene_id == "no":
+    print("Eres mayor de edad pero necesitas identificación")
+else:
+    print("Acceso denegado, eres menor de edad")
+
+
