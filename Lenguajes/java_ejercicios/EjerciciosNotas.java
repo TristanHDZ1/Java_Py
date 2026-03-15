@@ -20,7 +20,11 @@ public class EjerciciosNotas {
             System.out.println("Calificacion : D");
         } else {
             System.out.println("Calificacion : F - Reprobado");
+
         }
+        scanner.close();
     }
+
+    // Este code ya esta optimizado
 
 }
