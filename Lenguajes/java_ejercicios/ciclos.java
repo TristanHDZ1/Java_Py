@@ -1,5 +1,7 @@
 package java_ejercicios;
 
+import java.util.Scanner;
+
 public class ciclos {
 
     /*
@@ -64,6 +66,26 @@ public class ciclos {
         } else {
             System.out.println("No puedes entrar a la fiesta");
         }
+
+        System.out.println("\n=================== EJERCICIO ===========================\n");
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("======== Verificador de Acceso ========");
+
+        System.out.print("Ingresa tu edad: ");
+        int edad1 = scanner.nextInt();
+
+        System.out.print("¿Tienes identificación? (si/no): ");
+        String tieneId = scanner.next();
+
+        if (edad1 >= 18 && tieneId.equals("si")) {
+            System.out.println("Acceso permitido");
+        } else if (edad1 >= 18 && tieneId.equals("no")) {
+            System.out.println("Eres mayor de edad pero necesitas identificación");
+        } else {
+            System.out.println("Acceso denegado, eres menor de edad");
+        }
+
+        scanner.close();
 
     }
 
