@@ -1,4 +1,4 @@
-package java_ejercicios;
+package java_conseptos;
 
 import java.util.Scanner;
 
