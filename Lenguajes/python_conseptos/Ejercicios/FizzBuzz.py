@@ -7,6 +7,5 @@ elif numero % 3 == 0:
 elif numero % 5 == 0:
     print("Buzz")
 else:
-    print("El numero que ingresaste es negativo")
+    print("El numero que ingresaste no es multiplo de 3 y de 5")
 
-# El numero 
