@@ -27,7 +27,7 @@ public class FizzBuzz {
         } else if (numero % 5 == 0) {
             System.out.println("Buzz");
         } else {
-            System.out.println("El numero que ingresaste no es multiplo de 3 y de 5");
+            System.out.println(numero);
         }
         scanner.close();
 
