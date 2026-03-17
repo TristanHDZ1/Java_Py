@@ -23,6 +23,7 @@ public class mayorTresNumeros {
             System.out.println("El numero mayor es: " + numero3);
         }
 
+        scanner.close();
     }
 
 }
