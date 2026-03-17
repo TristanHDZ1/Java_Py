@@ -17,7 +17,7 @@ Entrada: 7   →  Salida: 7 */
 public class FizzBuzz {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Ingresa un numero del 1 al 100:");
+        System.out.println("Ingresa un numero: ");
         int numero = scanner.nextInt();
 
         if (numero % 3 == 0 && numero % 5 == 0) {
